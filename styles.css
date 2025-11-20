@@ -1,7 +1,6 @@
 body {
     margin: 0;
     font-family: "Poppins", sans-serif;
-    background-image: url(FONDO\ C.jpg);
     color: #1b1a1a;
     display: flex;
     justify-content: center;
@@ -13,24 +12,36 @@ body {
 }
 
 @keyframes animFondo {
-    0% { background: linear-gradient(135deg, #ff7ee2, #6a8dff); }
-    100% { background: linear-gradient(135deg, #ffd86a, #ff6ac4); }
+    0% {
+        background: linear-gradient(135deg, #ff7ee2, #6a8dff);
+    }
+
+    100% {
+        background: linear-gradient(135deg, #ffd86a, #ff6ac4);
+    }
 }
 
 .card {
-    background: rgba(255,255,255,0.38);
+    background: rgba(255, 255, 255, 0.38);
     backdrop-filter: blur(15px);
     border-radius: 25px;
     padding: 35px;
     width: 90%;
     max-width: 480px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
     animation: fadeIn 1.3s ease;
 }
 
 @keyframes fadeIn {
-    from { opacity: 0; transform: translateY(20px); }
-    to { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 h1 {
@@ -51,7 +62,7 @@ ul {
 }
 
 ul li {
-    background: rgba(255,255,255,0.25);
+    background: rgba(255, 255, 255, 0.25);
     margin: 8px 0;
     padding: 10px;
     border-radius: 12px;
@@ -80,6 +91,7 @@ ul li {
 #btn-wsp img {
     width: 26px;
 }
+
 .img-maquina {
     width: 30%;
     max-width: 260px;
